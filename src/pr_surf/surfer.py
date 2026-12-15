@@ -260,7 +260,7 @@ def _start_surf(popup: Page) -> None:
     """
     log.info("Clic sur 'Start' pour lancer le surf…")
 
-    active_btn = popup.locator("button[data-a='pause']")
+    active_btn = popup.locator("button[data-a='pause'], button[data-a='stop']")
     if active_btn.count() > 0:
         log.info("Le surf est déjà actif — pas besoin de cliquer sur Start.")
         return

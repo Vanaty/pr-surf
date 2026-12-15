@@ -13,6 +13,7 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
 # Only the packages required for a virtual display + noVNC
 RUN apt-get update && apt-get install -y --no-install-recommends \
         xvfb \
+        x11-utils \
         x11vnc \
         novnc \
         websockify \
